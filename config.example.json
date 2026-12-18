@@ -1,0 +1,10 @@
+{
+    "enabled": true,
+    "maxRetries": 2,
+    "baseDelayMs": 1000,
+    "maxDelayMs": 15000,
+    "statusWhitelist": "429, 500-599",
+    "retryOnNetworkError": true,
+    "respectRetryAfter": true,
+    "skipLocalhost": true
+}
