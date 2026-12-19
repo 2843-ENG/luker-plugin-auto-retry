@@ -5,6 +5,8 @@
     "maxDelayMs": 15000,
     "statusWhitelist": "429, 500-599",
     "retryOnNetworkError": true,
+    "retryOnSoftFailure": true,
+    "minResponseChars": 200,
     "respectRetryAfter": true,
     "skipLocalhost": true
 }
